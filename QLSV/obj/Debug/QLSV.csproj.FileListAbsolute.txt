@@ -1,0 +1,11 @@
+D:\C#\C#_2022\QLSV\QLSV\obj\Debug\QLSV.csproj.AssemblyReference.cache
+D:\C#\C#_2022\QLSV\QLSV\obj\Debug\QLSV.Form1.resources
+D:\C#\C#_2022\QLSV\QLSV\obj\Debug\QLSV.Properties.Resources.resources
+D:\C#\C#_2022\QLSV\QLSV\obj\Debug\QLSV.csproj.GenerateResource.cache
+D:\C#\C#_2022\QLSV\QLSV\obj\Debug\QLSV.csproj.CoreCompileInputs.cache
+D:\C#\C#_2022\QLSV\QLSV\bin\Debug\QLSV.exe.config
+D:\C#\C#_2022\QLSV\QLSV\bin\Debug\QLSV.exe
+D:\C#\C#_2022\QLSV\QLSV\bin\Debug\QLSV.pdb
+D:\C#\C#_2022\QLSV\QLSV\obj\Debug\QLSV.exe
+D:\C#\C#_2022\QLSV\QLSV\obj\Debug\QLSV.pdb
+D:\C#\C#_2022\QLSV\QLSV\obj\Debug\QLSV.exe.config
